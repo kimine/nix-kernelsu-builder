@@ -22,16 +22,10 @@ src.git = "https://github.com/KudProject/arm-linux-androideabi-4.9.git"
 fetch.git = "https://github.com/rifsxd/KernelSU-Next.git"
 src.github = "rifsxd/KernelSU-Next"
 
-[kernelsu-next-revision-code]
-fetch.url = "http://example.com"
-fetch.name = "unused"
-src.webpage = "https://api.github.com/repos/rifsxd/KernelSU-Next/releases?per_page=1"
-src.regex = "download\\/v[0-9\\._]+\\/KernelSU[^\"]*_([0-9]+)-release\\.apk"
-
 [kernelsu-stable]
 fetch.git = "https://github.com/tiann/KernelSU.git"
 # src.github = "tiann/KernelSU"
-src.manual = "v0.9.5"
+src.manual = "v3.2.4"
 
 [linux-amazon-karnak]
 fetch.github = "mt8163/android_kernel_amazon_karnak_4.9"
@@ -47,6 +41,16 @@ src.branch = "lineage-21"
 fetch.github = "LineageOS/android_kernel_motorola_sm8550"
 src.git = "https://github.com/LineageOS/android_kernel_motorola_sm8550.git"
 src.branch = "lineage-22.1"
+
+[linux-sony-pdx234-lineageos-23_2]
+fetch.github = "LineageOS/android_kernel_sony_sm8550"
+src.git = "https://github.com/LineageOS/android_kernel_sony_sm8550.git"
+src.branch = "lineage-23.2"
+
+[droidspaces]
+fetch.github = "ravindu644/Droidspaces-OSS"
+src.git = "https://github.com/ravindu644/Droidspaces-OSS.git"
+src.branch = "main"
 
 [linux-oneplus-13]
 fetch.github = "OnePlusOSS/android_kernel_common_oneplus_sm8750"

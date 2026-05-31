@@ -1,6 +1,6 @@
 _: {
   perSystem =
-    { pkgs, ... }:
+    { pkgs, lib, ... }:
     let
       sources = pkgs.callPackage _sources/generated.nix { };
     in
@@ -75,6 +75,69 @@ _: {
             "${sources.wildplus-kernel-patches.src}/69_hide_stuff.patch"
           ];
           kernelSrc = sources.linux-moto-rtwo-lineageos-22_1.src;
+        };
+
+        sony-pdx234-23_2 = {
+          clangVersion = "latest";
+          anyKernelVariant = "kernelsu";
+          kernelSU.enable = true;
+          kernelSU.variant = "official";
+          #kernelSU.revision = lib.mkForce "32457";
+
+          kernelDefconfigs = [
+            "gki_defconfig"
+            "vendor/kalama_GKI.config"
+            "vendor/sony/kalama_GKI.config"
+            "vendor/debugfs.config"
+            "vendor/sony/pdx234.config"
+          ];
+          kernelImageName = "Image";
+          kernelMakeFlags = [
+            "KCFLAGS=\"-w\""
+            "KCPPFLAGS=\"-w\""
+          ];
+
+          kernelConfig = ''
+            # Kernel configurations for full DroidSpaces support for GKI
+            # Copyright (C) 2026 ravindu644 <droidcasts@protonmail.com>
+
+            # IPC
+            CONFIG_SYSVIPC=y
+            CONFIG_POSIX_MQUEUE=y
+
+            # Namespaces
+            CONFIG_IPC_NS=y
+            CONFIG_PID_NS=y
+
+            # HW Access Support
+            CONFIG_DEVTMPFS=y
+
+            # --- Below configs are optional but recommended ---
+
+            # Networking (Docker/NAT support)
+            CONFIG_NETFILTER_XT_MATCH_ADDRTYPE=y
+
+            # UFW support
+            CONFIG_NETFILTER_XT_TARGET_REJECT=y
+            CONFIG_NETFILTER_XT_TARGET_LOG=y
+            CONFIG_NETFILTER_XT_MATCH_RECENT=y
+
+            # Fail2ban support
+            CONFIG_IP_SET=y
+            CONFIG_IP_SET_HASH_IP=y
+            CONFIG_IP_SET_HASH_NET=y
+            CONFIG_NETFILTER_XT_SET=y
+
+            # Enable xattr support on tmpfs
+            # (required for NixOS setcap wrappers in /run/wrappers)
+            CONFIG_TMPFS_XATTR=y
+          '';
+
+          kernelPatches = [
+            "${sources.droidspaces.src}/Documentation/resources/kernel-patches/GKI/below-kernel-6.12/001.GKI-below-6.12-fix_sysvipc_kabi_6_7_8.patch"
+          ];
+          kernelSrc = sources.linux-sony-pdx234-lineageos-23_2.src;
+          oemBootImg = resources/sony-pdx234-boot.img;
         };
 
         # BROKEN FOR NOW
