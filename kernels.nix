@@ -82,7 +82,7 @@ _: {
           anyKernelVariant = "kernelsu";
           kernelSU.enable = true;
           kernelSU.variant = "official";
-          #kernelSU.revision = lib.mkForce "32457";
+          # kernelSU.revision = lib.mkForce "32525";
 
           kernelDefconfigs = [
             "gki_defconfig"

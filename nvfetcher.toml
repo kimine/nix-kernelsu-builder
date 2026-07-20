@@ -19,13 +19,13 @@ fetch.github = "KudProject/arm-linux-androideabi-4.9"
 src.git = "https://github.com/KudProject/arm-linux-androideabi-4.9.git"
 
 [kernelsu-next]
-fetch.git = "https://github.com/rifsxd/KernelSU-Next.git"
+fetch.git = "https://github.com/KernelSU-Next/KernelSU-Next.git"
 src.github = "rifsxd/KernelSU-Next"
 
 [kernelsu-stable]
 fetch.git = "https://github.com/tiann/KernelSU.git"
 # src.github = "tiann/KernelSU"
-src.manual = "v3.2.4"
+src.manual = "v3.2.5"
 
 [linux-amazon-karnak]
 fetch.github = "mt8163/android_kernel_amazon_karnak_4.9"
@@ -90,6 +90,6 @@ fetch.git = "https://gitlab.com/simonpunk/susfs4ksu.git"
 src.git = "https://gitlab.com/simonpunk/susfs4ksu.git"
 src.branch = "gki-android15-6.6"
 
-[wildplus-kernel-patches]
-fetch.github = "WildPlusKernel/kernel_patches"
-src.git = "https://github.com/WildPlusKernel/kernel_patches.git"
+[wildkernels-patches]
+fetch.github = "WildKernels/kernel_patches"
+src.git = "https://github.com/WildKernels/kernel_patches.git"

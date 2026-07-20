@@ -161,7 +161,7 @@
           config = lib.mkMerge [
             (lib.mkIf (config.kernelSU.variant == "official") {
               kernelSU.src = sources.kernelsu-stable.src;
-              kernelSU.revision = "32457";
+              kernelSU.revision = "32525";
               kernelSU.subdirectory = "KernelSU";
             })
             (lib.mkIf (config.kernelSU.variant == "next") {
