@@ -60,7 +60,7 @@ let
   };
 
   usedLLVMPackages = pkgs."llvmPackages_${builtins.toString clangVersion}";
-  notlsDialectstdenv = usedLLVMPackages.stdenv.override (oldAttrs: {
+  noTLSDialectstdenv = usedLLVMPackages.stdenv.override (oldAttrs: {
     cc = oldAttrs.cc.override (prev: {
       extraBuildCommands = prev.extraBuildCommands + ''
         substituteInPlace $out/nix-support/add-local-cc-cflags-before.sh \
@@ -70,7 +70,7 @@ let
     });
   });
 in
-notlsDialectstdenv.mkDerivation {
+noTLSDialectstdenv.mkDerivation {
   name = "clang-kernel-${builtins.toString clangVersion}";
   inherit src;
 
