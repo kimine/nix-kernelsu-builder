@@ -60,8 +60,17 @@ let
   };
 
   usedLLVMPackages = pkgs."llvmPackages_${builtins.toString clangVersion}";
+  stdenv = usedLLVMPackages.stdenv.override (oldAttrs: {
+    cc = oldAttrs.cc.override (prev: {
+      extraBuildCommands = prev.extraBuildCommands + ''
+        substituteInPlace $out/nix-support/add-local-cc-cflags-before.sh \
+          --replace-quiet "'-mtls-dialect=gnu2'" "" \
+          --replace-quiet " -mtls-dialect=gnu2" ""
+      '';
+    });
+  });
 in
-usedLLVMPackages.stdenv.mkDerivation {
+stdenv.mkDerivation {
   name = "clang-kernel-${builtins.toString clangVersion}";
   inherit src;
 
