@@ -1,6 +1,6 @@
-[anykernel-kernelsu]
-fetch.github = "Kernel-SU/AnyKernel3"
-src.git = "https://github.com/Kernel-SU/AnyKernel3.git"
+# [anykernel-kernelsu]
+# fetch.github = "Kernel-SU/AnyKernel3"
+# src.git = "https://github.com/Kernel-SU/AnyKernel3.git"
 
 [anykernel-osm0sis]
 fetch.github = "osm0sis/AnyKernel3"
@@ -20,12 +20,13 @@ src.git = "https://github.com/KudProject/arm-linux-androideabi-4.9.git"
 
 [kernelsu-next]
 fetch.git = "https://github.com/KernelSU-Next/KernelSU-Next.git"
-src.github = "rifsxd/KernelSU-Next"
+#src.github = "rifsxd/KernelSU-Next"
+src.manual = "v3.4.2"
 
 [kernelsu-stable]
 fetch.git = "https://github.com/tiann/KernelSU.git"
 # src.github = "tiann/KernelSU"
-src.manual = "v3.2.5"
+src.manual = "v3.3.1"
 
 [linux-amazon-karnak]
 fetch.github = "mt8163/android_kernel_amazon_karnak_4.9"
@@ -46,6 +47,11 @@ src.branch = "lineage-22.1"
 fetch.github = "LineageOS/android_kernel_sony_sm8550"
 src.git = "https://github.com/LineageOS/android_kernel_sony_sm8550.git"
 src.branch = "lineage-23.2"
+
+[linux-sony-pdx234-lineageos-24]
+fetch.github = "LineageOS/android_kernel_sony_sm8550"
+src.git = "https://github.com/LineageOS/android_kernel_sony_sm8550.git"
+src.branch = "lineage-24.0"
 
 [droidspaces]
 fetch.github = "ravindu644/Droidspaces-OSS"

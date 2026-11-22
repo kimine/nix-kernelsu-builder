@@ -64,11 +64,11 @@ let
 
     kernelBuild = if clangVersion == null then kernelBuildGcc else kernelBuildClang;
 
-    anykernelZip = callPackage ./build-anykernel-zip.nix {
-      inherit arch kernelImageName;
-      kernel = kernelBuild;
-      variant = anyKernelVariant;
-    };
+    # anykernelZip = callPackage ./build-anykernel-zip.nix {
+    #   inherit arch kernelImageName;
+    #   kernel = kernelBuild;
+    #   variant = anyKernelVariant;
+    # };
 
     bootImg = callPackage ./build-boot-img.nix {
       inherit arch kernelImageName;
@@ -78,13 +78,13 @@ let
   };
 in
 runCommand "kernel-bundle" { passthru = pipeline; } (
+  #cp ${pipeline.anykernelZip}/anykernel.zip $out/
   ''
     mkdir -p $out
     cp ${pipeline.kernelBuild}/arch/${arch}/boot/${kernelImageName} $out/
       if [ -f ${pipeline.kernelBuild}/arch/${arch}/boot/dtbo.img ]; then
         cp ${pipeline.kernelBuild}/arch/${arch}/boot/dtbo.img $out/
       fi
-    cp ${pipeline.anykernelZip}/anykernel.zip $out/
   ''
   + (lib.optionalString (oemBootImg != null) ''
     cp ${pipeline.bootImg}/boot.img $out/

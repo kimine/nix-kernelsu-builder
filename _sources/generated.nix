@@ -6,53 +6,41 @@
   dockerTools,
 }:
 {
-  anykernel-kernelsu = {
-    pname = "anykernel-kernelsu";
-    version = "80e0cc9e736572ad16c7dc539ba9b6e40749f8e7";
-    src = fetchFromGitHub {
-      owner = "Kernel-SU";
-      repo = "AnyKernel3";
-      rev = "80e0cc9e736572ad16c7dc539ba9b6e40749f8e7";
-      fetchSubmodules = false;
-      sha256 = "sha256-8zVOkoMXkKQ+SCBg7jYn2H+RP7bb9x8MAOy/8d/P6Cc=";
-    };
-    date = "2025-11-07";
-  };
   anykernel-osm0sis = {
     pname = "anykernel-osm0sis";
-    version = "1c9a500dd4aa8081952523126e97eb155aed941b";
+    version = "41f04bdb4ee30a44e429c2c1131d5e8bb32b15f1";
     src = fetchFromGitHub {
       owner = "osm0sis";
       repo = "AnyKernel3";
-      rev = "1c9a500dd4aa8081952523126e97eb155aed941b";
+      rev = "41f04bdb4ee30a44e429c2c1131d5e8bb32b15f1";
       fetchSubmodules = false;
-      sha256 = "sha256-lADQ+Fyo5kX+At2O5xnBOs8R9XIctQS2GlLlT/bfWew=";
+      sha256 = "sha256-4haDk+5P7WnpDHHpcSD3U/1fzexl0SbMfSDK3Gne1Ng=";
     };
-    date = "2026-07-04";
+    date = "2026-10-27";
   };
   baseband-guard = {
     pname = "baseband-guard";
-    version = "1c664957da7539de860503940ee73c7447f1dfaf";
+    version = "028ff7fd509e2104596da7cc1ef8e6ce2a0c9082";
     src = fetchFromGitHub {
       owner = "vc-teahouse";
       repo = "Baseband-guard";
-      rev = "1c664957da7539de860503940ee73c7447f1dfaf";
+      rev = "028ff7fd509e2104596da7cc1ef8e6ce2a0c9082";
       fetchSubmodules = false;
-      sha256 = "sha256-7/GLRGAv/+ltwjyipSm/FbrErwO6+Fpv++ia3AxmkOg=";
+      sha256 = "sha256-JMfWhCHzJz2xu25kYj1Yvzy1W+tsr2lotwTZGY862kc=";
     };
-    date = "2026-07-20";
+    date = "2026-10-26";
   };
   droidspaces = {
     pname = "droidspaces";
-    version = "0b270d3d3b80eb4e0c3267a969c5ba4a7610c533";
+    version = "cdadb9eb5d0f86aacffff60776333e6f6b73a30a";
     src = fetchFromGitHub {
       owner = "ravindu644";
       repo = "Droidspaces-OSS";
-      rev = "0b270d3d3b80eb4e0c3267a969c5ba4a7610c533";
+      rev = "cdadb9eb5d0f86aacffff60776333e6f6b73a30a";
       fetchSubmodules = false;
-      sha256 = "sha256-79Wdy9kpZHVldyy+nZe91JgRemNarR7Hpz8MfCXaefg=";
+      sha256 = "sha256-ljDk6V4frVjdNMu4YzMk95EJ+tpsVIKP7IOV89UrYM0=";
     };
-    date = "2026-07-19";
+    date = "2026-11-07";
   };
   gcc-aarch64-linux-android = {
     pname = "gcc-aarch64-linux-android";
@@ -80,28 +68,28 @@
   };
   kernelsu-next = {
     pname = "kernelsu-next";
-    version = "v3.3.0";
+    version = "v3.4.2";
     src = fetchgit {
       url = "https://github.com/KernelSU-Next/KernelSU-Next.git";
-      rev = "v3.3.0";
+      rev = "v3.4.2";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-/7IuX9dIH39CZ6t0jJRTwEQs95U0Vx9xsxdiiDYi5jM=";
+      sha256 = "sha256-/Y2u9/IVsba1EmfHVENXVd3K7wM65/bW7FYl76byfH0=";
     };
   };
   kernelsu-stable = {
     pname = "kernelsu-stable";
-    version = "v3.2.5";
+    version = "v3.3.1";
     src = fetchgit {
       url = "https://github.com/tiann/KernelSU.git";
-      rev = "v3.2.5";
+      rev = "v3.3.1";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-70I/UvKGcsR42yJfyD1jFeuY4XcDbCidUVPdqbNfIdE=";
+      sha256 = "sha256-fVQTULKx2eb0trdMtqY0SmwU9jYMIfW0Gzw/6X+xz3U=";
     };
   };
   linux-amazon-karnak = {
@@ -166,15 +154,27 @@
   };
   linux-sony-pdx234-lineageos-23_2 = {
     pname = "linux-sony-pdx234-lineageos-23_2";
-    version = "3ddad1147e36cea04635ed001e38200e61d77455";
+    version = "49d976a625bb87fbf9dde9dc0a9f46fd16bc3214";
     src = fetchFromGitHub {
       owner = "LineageOS";
       repo = "android_kernel_sony_sm8550";
-      rev = "3ddad1147e36cea04635ed001e38200e61d77455";
+      rev = "49d976a625bb87fbf9dde9dc0a9f46fd16bc3214";
       fetchSubmodules = false;
-      sha256 = "sha256-uASVQg3WJ2HpnTD+706qwNBieDHIKeK2y8SbSlYlV2w=";
+      sha256 = "sha256-hx5kxFArkWz/4k9IAiXj6inmNgfFV9vty3UST8XHFSc=";
     };
-    date = "2026-07-03";
+    date = "2026-07-12";
+  };
+  linux-sony-pdx234-lineageos-24 = {
+    pname = "linux-sony-pdx234-lineageos-24";
+    version = "db39b3851f981d5ef933437758e662cfa272a007";
+    src = fetchFromGitHub {
+      owner = "LineageOS";
+      repo = "android_kernel_sony_sm8550";
+      rev = "db39b3851f981d5ef933437758e662cfa272a007";
+      fetchSubmodules = false;
+      sha256 = "sha256-dZG6qPWnhB14z7/rnK0rVtHG73+0QCf4eAHbp4ofvlA=";
+    };
+    date = "2026-09-15";
   };
   oneplus-13-sched-ext = {
     pname = "oneplus-13-sched-ext";
@@ -190,78 +190,78 @@
   };
   resukisu = {
     pname = "resukisu";
-    version = "930f61a654f35b98577e5da781fb30f9a1bc678b";
+    version = "7b65bde0710b5e7c6f755545cb15a4abd417f3a8";
     src = fetchFromGitHub {
       owner = "ReSukiSU";
       repo = "ReSukiSU";
-      rev = "930f61a654f35b98577e5da781fb30f9a1bc678b";
+      rev = "7b65bde0710b5e7c6f755545cb15a4abd417f3a8";
       fetchSubmodules = false;
-      sha256 = "sha256-anZnwQymHytvxQ+p7+Ne7AfydgYrG9BqydzaAJNjTjI=";
+      sha256 = "sha256-F5RZxOQo7+Hi3sKAyaxrLkIhegbjxBukC4tr4DkBYdY=";
     };
-    date = "2026-07-19";
+    date = "2026-11-16";
   };
   sukisu = {
     pname = "sukisu";
-    version = "b1d534bc41941b2c818d7a1a1dac341e4aabfc2d";
+    version = "4bec532dd447e2852aa8932afa768255350c103a";
     src = fetchFromGitHub {
       owner = "SukiSU-Ultra";
       repo = "SukiSU-Ultra";
-      rev = "b1d534bc41941b2c818d7a1a1dac341e4aabfc2d";
+      rev = "4bec532dd447e2852aa8932afa768255350c103a";
       fetchSubmodules = false;
-      sha256 = "sha256-T4TZHY/sbIi7SwApRenJ5IcoCzBlxi3hrCHCsBUGOos=";
+      sha256 = "sha256-P06dvH9rOPdY2RwummX8q1G6EP1ox34WoVXCjAUUq+4=";
     };
-    date = "2026-07-07";
+    date = "2026-11-16";
   };
   sukisu-patch = {
     pname = "sukisu-patch";
-    version = "547ae94bcaec53d030398f857950c64662043a5d";
+    version = "4ee085a39e3c95e44c9cac7af040e83bf926e6fa";
     src = fetchFromGitHub {
       owner = "SukiSU-Ultra";
       repo = "SukiSU_patch";
-      rev = "547ae94bcaec53d030398f857950c64662043a5d";
+      rev = "4ee085a39e3c95e44c9cac7af040e83bf926e6fa";
       fetchSubmodules = false;
-      sha256 = "sha256-5lccNYqSJKZJ30NbuwqdFEk5+p4B6ywMKC2dwDj+NLo=";
+      sha256 = "sha256-tag8TfanM7MSJUfGMAmMCaqRmQES2iwlFCBEo/uGzbA=";
     };
-    date = "2026-03-15";
+    date = "2026-11-13";
   };
   susfs-android13-5_15 = {
     pname = "susfs-android13-5_15";
-    version = "e29e344398995898a3b2f2a00f8979e2a599ba96";
+    version = "c1d1da42b74771944207ec45aaceff9c57e84985";
     src = fetchgit {
       url = "https://gitlab.com/simonpunk/susfs4ksu.git";
-      rev = "e29e344398995898a3b2f2a00f8979e2a599ba96";
+      rev = "c1d1da42b74771944207ec45aaceff9c57e84985";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-EaOqlsnShikJWLpz2qQqn7/hA7Q4PsCWDbe/eMHpeoo=";
+      sha256 = "sha256-H0HOn8VJ6UwtNw+6fz9gZ/joFbKj1yWRiQ4p1QZgf0E=";
     };
-    date = "2026-07-20";
+    date = "2026-11-15";
   };
   susfs-android15-6_6 = {
     pname = "susfs-android15-6_6";
-    version = "d4f50f6d7cfa21fef497c48cdeffa3b50952bf56";
+    version = "f98f08223bbf469cc0a1542166383d253557fc32";
     src = fetchgit {
       url = "https://gitlab.com/simonpunk/susfs4ksu.git";
-      rev = "d4f50f6d7cfa21fef497c48cdeffa3b50952bf56";
+      rev = "f98f08223bbf469cc0a1542166383d253557fc32";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-YriNlw4J/0tMzdDWtbUrPtbSURKgFm46Nn3mGRqRn/M=";
+      sha256 = "sha256-Kj2nlksvX6cQXDOFh4M2671cro86mzNfDoQ9PA7nNa8=";
     };
-    date = "2026-07-20";
+    date = "2026-11-15";
   };
   wildkernels-patches = {
     pname = "wildkernels-patches";
-    version = "2ee34500cb4c3ee954ba36090e11f6ff08b3ec2f";
+    version = "70c394f16d82b0f85a4f07617630d82dde6d203c";
     src = fetchFromGitHub {
       owner = "WildKernels";
       repo = "kernel_patches";
-      rev = "2ee34500cb4c3ee954ba36090e11f6ff08b3ec2f";
+      rev = "70c394f16d82b0f85a4f07617630d82dde6d203c";
       fetchSubmodules = false;
-      sha256 = "sha256-MBYsqyep/Lnjg4O7Uw8TWzhib1VSbpG+PiXwoYAveCw=";
+      sha256 = "sha256-jIADcxrIClVwqcEWT8k+YoCQ7zsAlsX6IVm/35W1eKo=";
     };
-    date = "2026-07-13";
+    date = "2026-11-19";
   };
 }

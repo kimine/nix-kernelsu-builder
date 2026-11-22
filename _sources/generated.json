@@ -1,28 +1,7 @@
 {
-    "anykernel-kernelsu": {
-        "cargoLock": null,
-        "date": "2025-11-07",
-        "extract": null,
-        "name": "anykernel-kernelsu",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "Kernel-SU",
-            "repo": "AnyKernel3",
-            "rev": "80e0cc9e736572ad16c7dc539ba9b6e40749f8e7",
-            "sha256": "sha256-8zVOkoMXkKQ+SCBg7jYn2H+RP7bb9x8MAOy/8d/P6Cc=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "80e0cc9e736572ad16c7dc539ba9b6e40749f8e7"
-    },
     "anykernel-osm0sis": {
         "cargoLock": null,
-        "date": "2026-07-04",
+        "date": "2026-10-27",
         "extract": null,
         "name": "anykernel-osm0sis",
         "passthru": null,
@@ -34,16 +13,16 @@
             "name": null,
             "owner": "osm0sis",
             "repo": "AnyKernel3",
-            "rev": "1c9a500dd4aa8081952523126e97eb155aed941b",
-            "sha256": "sha256-lADQ+Fyo5kX+At2O5xnBOs8R9XIctQS2GlLlT/bfWew=",
+            "rev": "41f04bdb4ee30a44e429c2c1131d5e8bb32b15f1",
+            "sha256": "sha256-4haDk+5P7WnpDHHpcSD3U/1fzexl0SbMfSDK3Gne1Ng=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "1c9a500dd4aa8081952523126e97eb155aed941b"
+        "version": "41f04bdb4ee30a44e429c2c1131d5e8bb32b15f1"
     },
     "baseband-guard": {
         "cargoLock": null,
-        "date": "2026-07-20",
+        "date": "2026-10-26",
         "extract": null,
         "name": "baseband-guard",
         "passthru": null,
@@ -55,16 +34,16 @@
             "name": null,
             "owner": "vc-teahouse",
             "repo": "Baseband-guard",
-            "rev": "1c664957da7539de860503940ee73c7447f1dfaf",
-            "sha256": "sha256-7/GLRGAv/+ltwjyipSm/FbrErwO6+Fpv++ia3AxmkOg=",
+            "rev": "028ff7fd509e2104596da7cc1ef8e6ce2a0c9082",
+            "sha256": "sha256-JMfWhCHzJz2xu25kYj1Yvzy1W+tsr2lotwTZGY862kc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "1c664957da7539de860503940ee73c7447f1dfaf"
+        "version": "028ff7fd509e2104596da7cc1ef8e6ce2a0c9082"
     },
     "droidspaces": {
         "cargoLock": null,
-        "date": "2026-07-19",
+        "date": "2026-11-07",
         "extract": null,
         "name": "droidspaces",
         "passthru": null,
@@ -76,12 +55,12 @@
             "name": null,
             "owner": "ravindu644",
             "repo": "Droidspaces-OSS",
-            "rev": "0b270d3d3b80eb4e0c3267a969c5ba4a7610c533",
-            "sha256": "sha256-79Wdy9kpZHVldyy+nZe91JgRemNarR7Hpz8MfCXaefg=",
+            "rev": "cdadb9eb5d0f86aacffff60776333e6f6b73a30a",
+            "sha256": "sha256-ljDk6V4frVjdNMu4YzMk95EJ+tpsVIKP7IOV89UrYM0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "0b270d3d3b80eb4e0c3267a969c5ba4a7610c533"
+        "version": "cdadb9eb5d0f86aacffff60776333e6f6b73a30a"
     },
     "gcc-aarch64-linux-android": {
         "cargoLock": null,
@@ -137,13 +116,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "v3.3.0",
-            "sha256": "sha256-/7IuX9dIH39CZ6t0jJRTwEQs95U0Vx9xsxdiiDYi5jM=",
+            "rev": "v3.4.2",
+            "sha256": "sha256-/Y2u9/IVsba1EmfHVENXVd3K7wM65/bW7FYl76byfH0=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/KernelSU-Next/KernelSU-Next.git"
         },
-        "version": "v3.3.0"
+        "version": "v3.4.2"
     },
     "kernelsu-stable": {
         "cargoLock": null,
@@ -157,13 +136,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "v3.2.5",
-            "sha256": "sha256-70I/UvKGcsR42yJfyD1jFeuY4XcDbCidUVPdqbNfIdE=",
+            "rev": "v3.3.1",
+            "sha256": "sha256-fVQTULKx2eb0trdMtqY0SmwU9jYMIfW0Gzw/6X+xz3U=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://github.com/tiann/KernelSU.git"
         },
-        "version": "v3.2.5"
+        "version": "v3.3.1"
     },
     "linux-amazon-karnak": {
         "cargoLock": null,
@@ -272,7 +251,7 @@
     },
     "linux-sony-pdx234-lineageos-23_2": {
         "cargoLock": null,
-        "date": "2026-07-03",
+        "date": "2026-07-12",
         "extract": null,
         "name": "linux-sony-pdx234-lineageos-23_2",
         "passthru": null,
@@ -284,12 +263,33 @@
             "name": null,
             "owner": "LineageOS",
             "repo": "android_kernel_sony_sm8550",
-            "rev": "3ddad1147e36cea04635ed001e38200e61d77455",
-            "sha256": "sha256-uASVQg3WJ2HpnTD+706qwNBieDHIKeK2y8SbSlYlV2w=",
+            "rev": "49d976a625bb87fbf9dde9dc0a9f46fd16bc3214",
+            "sha256": "sha256-hx5kxFArkWz/4k9IAiXj6inmNgfFV9vty3UST8XHFSc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "3ddad1147e36cea04635ed001e38200e61d77455"
+        "version": "49d976a625bb87fbf9dde9dc0a9f46fd16bc3214"
+    },
+    "linux-sony-pdx234-lineageos-24": {
+        "cargoLock": null,
+        "date": "2026-09-15",
+        "extract": null,
+        "name": "linux-sony-pdx234-lineageos-24",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "LineageOS",
+            "repo": "android_kernel_sony_sm8550",
+            "rev": "db39b3851f981d5ef933437758e662cfa272a007",
+            "sha256": "sha256-dZG6qPWnhB14z7/rnK0rVtHG73+0QCf4eAHbp4ofvlA=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "db39b3851f981d5ef933437758e662cfa272a007"
     },
     "oneplus-13-sched-ext": {
         "cargoLock": null,
@@ -314,7 +314,7 @@
     },
     "resukisu": {
         "cargoLock": null,
-        "date": "2026-07-19",
+        "date": "2026-11-16",
         "extract": null,
         "name": "resukisu",
         "passthru": null,
@@ -326,16 +326,16 @@
             "name": null,
             "owner": "ReSukiSU",
             "repo": "ReSukiSU",
-            "rev": "930f61a654f35b98577e5da781fb30f9a1bc678b",
-            "sha256": "sha256-anZnwQymHytvxQ+p7+Ne7AfydgYrG9BqydzaAJNjTjI=",
+            "rev": "7b65bde0710b5e7c6f755545cb15a4abd417f3a8",
+            "sha256": "sha256-F5RZxOQo7+Hi3sKAyaxrLkIhegbjxBukC4tr4DkBYdY=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "930f61a654f35b98577e5da781fb30f9a1bc678b"
+        "version": "7b65bde0710b5e7c6f755545cb15a4abd417f3a8"
     },
     "sukisu": {
         "cargoLock": null,
-        "date": "2026-07-07",
+        "date": "2026-11-16",
         "extract": null,
         "name": "sukisu",
         "passthru": null,
@@ -347,16 +347,16 @@
             "name": null,
             "owner": "SukiSU-Ultra",
             "repo": "SukiSU-Ultra",
-            "rev": "b1d534bc41941b2c818d7a1a1dac341e4aabfc2d",
-            "sha256": "sha256-T4TZHY/sbIi7SwApRenJ5IcoCzBlxi3hrCHCsBUGOos=",
+            "rev": "4bec532dd447e2852aa8932afa768255350c103a",
+            "sha256": "sha256-P06dvH9rOPdY2RwummX8q1G6EP1ox34WoVXCjAUUq+4=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "b1d534bc41941b2c818d7a1a1dac341e4aabfc2d"
+        "version": "4bec532dd447e2852aa8932afa768255350c103a"
     },
     "sukisu-patch": {
         "cargoLock": null,
-        "date": "2026-03-15",
+        "date": "2026-11-13",
         "extract": null,
         "name": "sukisu-patch",
         "passthru": null,
@@ -368,16 +368,16 @@
             "name": null,
             "owner": "SukiSU-Ultra",
             "repo": "SukiSU_patch",
-            "rev": "547ae94bcaec53d030398f857950c64662043a5d",
-            "sha256": "sha256-5lccNYqSJKZJ30NbuwqdFEk5+p4B6ywMKC2dwDj+NLo=",
+            "rev": "4ee085a39e3c95e44c9cac7af040e83bf926e6fa",
+            "sha256": "sha256-tag8TfanM7MSJUfGMAmMCaqRmQES2iwlFCBEo/uGzbA=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "547ae94bcaec53d030398f857950c64662043a5d"
+        "version": "4ee085a39e3c95e44c9cac7af040e83bf926e6fa"
     },
     "susfs-android13-5_15": {
         "cargoLock": null,
-        "date": "2026-07-20",
+        "date": "2026-11-15",
         "extract": null,
         "name": "susfs-android13-5_15",
         "passthru": null,
@@ -387,17 +387,17 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "e29e344398995898a3b2f2a00f8979e2a599ba96",
-            "sha256": "sha256-EaOqlsnShikJWLpz2qQqn7/hA7Q4PsCWDbe/eMHpeoo=",
+            "rev": "c1d1da42b74771944207ec45aaceff9c57e84985",
+            "sha256": "sha256-H0HOn8VJ6UwtNw+6fz9gZ/joFbKj1yWRiQ4p1QZgf0E=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://gitlab.com/simonpunk/susfs4ksu.git"
         },
-        "version": "e29e344398995898a3b2f2a00f8979e2a599ba96"
+        "version": "c1d1da42b74771944207ec45aaceff9c57e84985"
     },
     "susfs-android15-6_6": {
         "cargoLock": null,
-        "date": "2026-07-20",
+        "date": "2026-11-15",
         "extract": null,
         "name": "susfs-android15-6_6",
         "passthru": null,
@@ -407,17 +407,17 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "d4f50f6d7cfa21fef497c48cdeffa3b50952bf56",
-            "sha256": "sha256-YriNlw4J/0tMzdDWtbUrPtbSURKgFm46Nn3mGRqRn/M=",
+            "rev": "f98f08223bbf469cc0a1542166383d253557fc32",
+            "sha256": "sha256-Kj2nlksvX6cQXDOFh4M2671cro86mzNfDoQ9PA7nNa8=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://gitlab.com/simonpunk/susfs4ksu.git"
         },
-        "version": "d4f50f6d7cfa21fef497c48cdeffa3b50952bf56"
+        "version": "f98f08223bbf469cc0a1542166383d253557fc32"
     },
     "wildkernels-patches": {
         "cargoLock": null,
-        "date": "2026-07-13",
+        "date": "2026-11-19",
         "extract": null,
         "name": "wildkernels-patches",
         "passthru": null,
@@ -429,11 +429,11 @@
             "name": null,
             "owner": "WildKernels",
             "repo": "kernel_patches",
-            "rev": "2ee34500cb4c3ee954ba36090e11f6ff08b3ec2f",
-            "sha256": "sha256-MBYsqyep/Lnjg4O7Uw8TWzhib1VSbpG+PiXwoYAveCw=",
+            "rev": "70c394f16d82b0f85a4f07617630d82dde6d203c",
+            "sha256": "sha256-jIADcxrIClVwqcEWT8k+YoCQ7zsAlsX6IVm/35W1eKo=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "2ee34500cb4c3ee954ba36090e11f6ff08b3ec2f"
+        "version": "70c394f16d82b0f85a4f07617630d82dde6d203c"
     }
 }
