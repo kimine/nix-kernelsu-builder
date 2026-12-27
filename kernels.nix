@@ -143,7 +143,7 @@ _: {
         sony-pdx234-24 = {
           clangVersion = "latest";
           anyKernelVariant = "kernelsu";
-          kernelSU.enable = true;
+          kernelSU.enable = false;
           kernelSU.variant = "official";
           kernelSU.revision = lib.mkForce "32680";
 

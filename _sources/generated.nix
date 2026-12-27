@@ -20,27 +20,27 @@
   };
   baseband-guard = {
     pname = "baseband-guard";
-    version = "028ff7fd509e2104596da7cc1ef8e6ce2a0c9082";
+    version = "48d9fdea643bcb41d204541400e9d8656b97a54f";
     src = fetchFromGitHub {
       owner = "vc-teahouse";
       repo = "Baseband-guard";
-      rev = "028ff7fd509e2104596da7cc1ef8e6ce2a0c9082";
+      rev = "48d9fdea643bcb41d204541400e9d8656b97a54f";
       fetchSubmodules = false;
-      sha256 = "sha256-JMfWhCHzJz2xu25kYj1Yvzy1W+tsr2lotwTZGY862kc=";
+      sha256 = "sha256-KZfoKxyFulv1zYGawkrhwrUVsXld9rlLOkm6LHVUgMQ=";
     };
-    date = "2026-10-26";
+    date = "2026-11-23";
   };
   droidspaces = {
     pname = "droidspaces";
-    version = "cdadb9eb5d0f86aacffff60776333e6f6b73a30a";
+    version = "c071f8ade1d64ac6815235c6a688ec2e2f76f30d";
     src = fetchFromGitHub {
       owner = "ravindu644";
       repo = "Droidspaces-OSS";
-      rev = "cdadb9eb5d0f86aacffff60776333e6f6b73a30a";
+      rev = "c071f8ade1d64ac6815235c6a688ec2e2f76f30d";
       fetchSubmodules = false;
-      sha256 = "sha256-ljDk6V4frVjdNMu4YzMk95EJ+tpsVIKP7IOV89UrYM0=";
+      sha256 = "sha256-nBBx0nwN/oZr4jNgMEstL+vVxYONCs4IsBtExNw96VE=";
     };
-    date = "2026-11-07";
+    date = "2026-12-26";
   };
   gcc-aarch64-linux-android = {
     pname = "gcc-aarch64-linux-android";
@@ -81,15 +81,15 @@
   };
   kernelsu-stable = {
     pname = "kernelsu-stable";
-    version = "v3.3.1";
+    version = "v3.3.2";
     src = fetchgit {
       url = "https://github.com/tiann/KernelSU.git";
-      rev = "v3.3.1";
+      rev = "v3.3.2";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-fVQTULKx2eb0trdMtqY0SmwU9jYMIfW0Gzw/6X+xz3U=";
+      sha256 = "sha256-TFUZEBro2YwWutM1nbEO2Grj5Tg/Hg2qkjqfRfCYhPw=";
     };
   };
   linux-amazon-karnak = {
@@ -166,15 +166,15 @@
   };
   linux-sony-pdx234-lineageos-24 = {
     pname = "linux-sony-pdx234-lineageos-24";
-    version = "db39b3851f981d5ef933437758e662cfa272a007";
+    version = "f9afcff656deb272cac24230a355795e9dff5ed2";
     src = fetchFromGitHub {
       owner = "LineageOS";
       repo = "android_kernel_sony_sm8550";
-      rev = "db39b3851f981d5ef933437758e662cfa272a007";
+      rev = "f9afcff656deb272cac24230a355795e9dff5ed2";
       fetchSubmodules = false;
-      sha256 = "sha256-dZG6qPWnhB14z7/rnK0rVtHG73+0QCf4eAHbp4ofvlA=";
+      sha256 = "sha256-kIv47MWaYl4xlejgl0zU+NY49sc8i4PZOm7x5oFWsUk=";
     };
-    date = "2026-09-15";
+    date = "2026-12-02";
   };
   oneplus-13-sched-ext = {
     pname = "oneplus-13-sched-ext";
@@ -190,15 +190,15 @@
   };
   resukisu = {
     pname = "resukisu";
-    version = "7b65bde0710b5e7c6f755545cb15a4abd417f3a8";
+    version = "591cb52819a0c2fb5f4e3d1cf239eba5a201a842";
     src = fetchFromGitHub {
       owner = "ReSukiSU";
       repo = "ReSukiSU";
-      rev = "7b65bde0710b5e7c6f755545cb15a4abd417f3a8";
+      rev = "591cb52819a0c2fb5f4e3d1cf239eba5a201a842";
       fetchSubmodules = false;
-      sha256 = "sha256-F5RZxOQo7+Hi3sKAyaxrLkIhegbjxBukC4tr4DkBYdY=";
+      sha256 = "sha256-b/ZzewuaoLBq83zdj9gTxyJh6cWsIO4tmN42SEuZ6Js=";
     };
-    date = "2026-11-16";
+    date = "2026-12-26";
   };
   sukisu = {
     pname = "sukisu";
@@ -226,42 +226,42 @@
   };
   susfs-android13-5_15 = {
     pname = "susfs-android13-5_15";
-    version = "c1d1da42b74771944207ec45aaceff9c57e84985";
+    version = "c5bef918803b70f1852cdd954665cddc1d8d7c6e";
     src = fetchgit {
       url = "https://gitlab.com/simonpunk/susfs4ksu.git";
-      rev = "c1d1da42b74771944207ec45aaceff9c57e84985";
+      rev = "c5bef918803b70f1852cdd954665cddc1d8d7c6e";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-H0HOn8VJ6UwtNw+6fz9gZ/joFbKj1yWRiQ4p1QZgf0E=";
+      sha256 = "sha256-KCOAqs1m1Wq7pK8ToQr+Vf+0mS/J6spt42cWkrH/CQk=";
     };
-    date = "2026-11-15";
+    date = "2026-12-24";
   };
   susfs-android15-6_6 = {
     pname = "susfs-android15-6_6";
-    version = "f98f08223bbf469cc0a1542166383d253557fc32";
+    version = "07b2a14499589df95de0cec1acb9d65054ba118e";
     src = fetchgit {
       url = "https://gitlab.com/simonpunk/susfs4ksu.git";
-      rev = "f98f08223bbf469cc0a1542166383d253557fc32";
+      rev = "07b2a14499589df95de0cec1acb9d65054ba118e";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-Kj2nlksvX6cQXDOFh4M2671cro86mzNfDoQ9PA7nNa8=";
+      sha256 = "sha256-4gDAyth3FQNPBFxVHX8RX5+iTy/x75XcR82WRIMuG0g=";
     };
-    date = "2026-11-15";
+    date = "2026-12-24";
   };
   wildkernels-patches = {
     pname = "wildkernels-patches";
-    version = "70c394f16d82b0f85a4f07617630d82dde6d203c";
+    version = "7f5ba866e73342202c57ab5ad5f158dc293a504b";
     src = fetchFromGitHub {
       owner = "WildKernels";
       repo = "kernel_patches";
-      rev = "70c394f16d82b0f85a4f07617630d82dde6d203c";
+      rev = "7f5ba866e73342202c57ab5ad5f158dc293a504b";
       fetchSubmodules = false;
-      sha256 = "sha256-jIADcxrIClVwqcEWT8k+YoCQ7zsAlsX6IVm/35W1eKo=";
+      sha256 = "sha256-3Tj9onVFKtYXy94aVfCtnb/SU/FXR11QKDfNmPIsQ2w=";
     };
-    date = "2026-11-19";
+    date = "2026-12-27";
   };
 }
